@@ -1,0 +1,21 @@
+<!--Based on https://github.com/blairanderson/countdown-tachyons-jekyll/blob/master/js/clock.js-->
+<div class="clock" id="clockdiv" data-deadline="{{ include.to | default: site.data.event.deadline | escape }}">
+  <div class="element">
+    <span class="days"></span>
+    <span class="">dager</span>
+  </div>
+  <div class="element">
+    <span class="hours"></span>
+    <span class="">timer</span>
+  </div>
+  <div class="element">
+    <span class="minutes"></span>
+    <span class="">minutter</span>
+  </div>
+  <div>
+    <span class="seconds"></span>
+    <span class="">sekund</span>
+  </div>
+</div>
+
+<script src="./assets/js/clock.js" charset="utf-8"></script>
